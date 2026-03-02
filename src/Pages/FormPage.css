@@ -1,0 +1,187 @@
+.form-page-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #000;
+}
+
+.left-neon-side {
+  flex: 0 0 35%;
+  background-color: #B9FA00;
+  /* Top padding matches the right side to align headers */
+  padding: 120px 50px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Changed from center to top align content */
+}
+
+.left-neon-side h1 {
+  font-size: 34px;
+  font-weight: 900;
+  margin: 0 0 10px 0; /* Removed top margin to align with h2 */
+  line-height: 1.1;
+}
+
+.left-neon-side p {
+    font-size: 20px;
+    font-weight: 500;
+    max-width: 550px;
+}
+
+/* --- Social Icons Layout --- */
+.social-icons {
+  padding: 20px 0;
+  display: flex; /* Makes them horizontal */
+  gap: 12px;
+}
+
+.social-icons a {
+  background-color: #000;
+  color: #fff;
+  width: 45px;
+  height: 45px;  
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  transform: translateY(-5px);
+  background-color: #222;
+}
+
+.side-illustration {
+  width: 100%;
+  max-width: 550px;
+  margin: 20px 0;
+  align-self: center;
+}
+
+/* --- Right Side Alignment --- */
+.right-black-side {
+  flex: 0 0 65%;
+  padding: 120px 50px; /* Same 80px top padding as left side */
+  background-color: #000;
+  color: #fff;
+}
+
+.main-form h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 0; /* Removed margin to match the H1 on the left */
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.input-box label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.input-box input, .input-box select, .input-box textarea {
+  width: 100%;
+  padding: 15px;
+  background: #2a2a2a; /* Slightly lighter for better visibility */
+  border: 1px solid #333;
+  border-radius: 12px;
+  color: #fff;
+  font-family: inherit;
+}
+
+/* Styling for special row types */
+.phone-input {
+    display: flex;
+    gap: 10px;
+}
+.phone-input span {
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #333;
+}
+.status-text {
+  margin-top: 15px;
+  font-weight: 700;
+  color: #B9FA00; /* Neon color */
+  font-size: 14px;
+}
+
+.upload-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #222;
+  padding: 15px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #B9FA00;
+  transition: border-color 0.3s;
+}
+/* If you want to show it's required when empty */
+.upload-area:invalid {
+  border-color: #ff4d4d;
+}
+
+.upload-area span {
+  font-size: 14px;
+  color: #aaa;
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.download-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #B9FA00;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    height: 50px;
+}
+
+.full-width { grid-column: span 2; }
+
+.submit-neon-btn {
+    background: #B9FA00;
+    color: #000;
+    padding: 10px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    display: inline-flex;
+    text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 30px;
+  transition: 0.3s;
+}
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 1024px) {
+  .form-page-container { flex-direction: column; }
+  .left-neon-side, .right-black-side { 
+    flex: 0 0 100%; 
+    padding: 60px 30px;
+  }
+  .form-grid { grid-template-columns: 1fr; }
+  .full-width { grid-column: span 1; }
+  
+  .left-neon-side h1, .main-form h2 {
+      font-size: 30px;
+  }
+}

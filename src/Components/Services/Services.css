@@ -1,0 +1,134 @@
+.services-section {
+  background-color: #000000;
+  /* min-height: 100vh; */
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* Side Pattern */
+.pixel-sidebar {
+  width: 60px;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.pixel-dot {
+  width: 15px;
+  height: 15px;
+  /* background-color: #B9FA00; */
+  /* clip-path: polygon(0% 0%, 100% 0%, 100% 70%, 70% 100%, 0% 100%); */
+   /* Slightly techy shape */
+}
+
+/* Main Content */
+.content-wrapper {
+  flex-grow: 1;
+  padding: 80px 5% 80px 2%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+}
+
+.section-title {
+  color: white;
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 80px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Grid Layout */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 100px;
+  row-gap: 50px;
+}
+
+.service-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+}
+
+.service-name {
+  color: white;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.service-icon-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  /* If your imported icons aren't black, uncomment the line below to force them to black */
+  /* filter: brightness(0); */
+}
+
+.icon-box {
+  background-color: #B9FA00;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  flex-shrink: 0;
+  overflow: hidden; /* Keeps the image inside the rounded corners */
+}
+.service-divider {
+  height: 1.5px;
+  background: linear-gradient(90deg, #B9FA00 );
+}
+
+/* Button */
+.cta-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.contact-btn {
+ background: #B9FA00;
+    color: #121617;
+    padding: 14px 25px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    border: 0;
+    outline: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+  .btn img{
+    width: 15px;
+    margin-left: 10px;
+  }
+
+/* .contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(204, 255, 0, 0.4);
+} */
+
+/* Responsiveness */
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  .pixel-sidebar {
+    display: none;
+  }
+  .section-title {
+    font-size: 1.8rem;
+  }
+}

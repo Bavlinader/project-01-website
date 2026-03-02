@@ -1,0 +1,89 @@
+nav {
+    width: 90%; /* Increased for better fit */
+    max-width: 1200px;
+    background: #000;
+    color: #fff;
+    padding: 10px 30px;
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%); /* This perfectly centers the navbar */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    border-radius: 100px;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 150px;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 5px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Mobile Menu Button Styling */
+.menu-icon {
+    display: none; /* Hidden on desktop */
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-icon div {
+    width: 25px;
+    height: 3px;
+    background-color: #B9FA00; /* Neon color */
+    transition: 0.3s;
+}
+
+/* RESPONSIVE BREAKPOINT */
+@media (max-width: 900px) {
+    nav {
+        border-radius: 50px;
+        padding: 10px 20px;
+    }
+
+    .menu-icon {
+        display: flex;
+        z-index: 1001;
+    }
+
+    nav ul {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        background: #000;
+        color: #fff;
+        width: 250px;
+        border-radius: 20px;
+        height: 500px;
+        padding-top: 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        transition: 0.5s;
+        z-index: -1;
+    }
+
+    .hide-mobile-menu {
+        right: -400px; /* Slides menu out of view */
+    }
+
+    nav ul li {
+        margin: 20px 0;
+        display: block;
+    }
+
+    /* Animation for the hamburger to "X" */
+    .line1.active { transform: rotate(-45deg) translate(-5px, 6px); }
+    .line2.active { opacity: 0; }
+    .line3.active { transform: rotate(45deg) translate(-5px, -6px); }
+}
